@@ -2,15 +2,16 @@
 
 ## Hi, I'm Gangadharan Saminathan 👋
 
-### Full-Stack Engineer · Observability & Grafana Plugins · Node.js · Flutter
+### Senior Software Engineer · Full-Stack (Node.js · TypeScript · React) · Observability & AIOps · Applied AI
 
-I build TypeScript backends, Grafana Scenes plugins and cross-platform apps, from the API layer to the dashboard to the phone.
+14+ years building web platforms, from serverless AWS microservices to enterprise Grafana plugins and agentic AI assistants.
+
+📍 Chennai, India
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GangadharanSaminathan)
-<!-- Uncomment and fill in:
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gangadharan.saminathan@gmail.com)
+<!-- Uncomment and add your LinkedIn URL:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-HANDLE)
-[![Website](https://img.shields.io/badge/Website-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://YOUR-SITE)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
 -->
 
 </div>
@@ -23,32 +24,49 @@ I build TypeScript backends, Grafana Scenes plugins and cross-platform apps, fro
 <tr>
 <td width="50%" valign="top">
 
-**Observability & Grafana**
-Custom Grafana Scenes app plugins and service-dependency graphs with live metrics.
+**Observability & AIOps**
+Enterprise observability platforms: custom Grafana Enterprise plugins (Scenes, Plugin SDK), alert intelligence, SLO tracking, RCA and forecasting. Built on Prometheus/Mimir, Loki and OpenTelemetry.
 
 </td>
 <td width="50%" valign="top">
 
-**Backend APIs**
-Node.js / Express services in TypeScript with structured logging, JWT auth, Swagger docs, and MySQL/SQLite.
+**Applied & agentic AI**
+AI chatbots for operations teams built with LangGraph, LangChain, Azure OpenAI, MCP tools, embeddings and hybrid retrieval, routed through a Portkey gateway.
 
 </td>
 </tr>
 <tr>
 <td valign="top">
 
-**Web & mobile apps**
-React 19 + Vite + Tailwind PWAs, and Flutter apps shipped through GitHub Actions Android builds.
+**Cloud-native backends**
+Node.js, NestJS and Express microservices and serverless (Lambda) workloads on AWS, with GraphQL/REST APIs, OAuth 2.0 and CI/CD through Jenkins and GitHub.
 
 </td>
 <td valign="top">
 
-**AI-assisted products**
-Adding Google Gemini to real-world apps for in-app guidance and assistants.
+**Full-stack delivery & leadership**
+End-to-end ownership from design to deployment, reusable React/TypeScript component libraries, and mentoring teams on cloud-native practices and code quality.
 
 </td>
 </tr>
 </table>
+
+## 💼 Experience at a glance
+
+| Period | Role | Domain |
+|---|---|---|
+| 2025 – now | Senior Software Engineer · **Cognizant** | Enterprise observability & AIOps platform for retail |
+| 2024 | Senior Software Engineer · **Cognizant** | Mobile-first vehicle logistics & dispatch app |
+| 2020 – 2024 | Senior Software Engineer · **Cognizant** | B2C platform for a global asset-management firm |
+| 2019 – 2020 | Senior Software Engineer · **Cognizant** | Online tutoring & learning platform |
+| 2011 – 2019 | Team Lead · **InfoWave Knowledgeware** | Multi-tenant cloud media asset management (S3, transcoding, streaming) |
+
+## 🏆 Highlights
+
+- 📈 **+30% app usage** from UI/UX improvements to a logistics dispatch app
+- ⚡ Led delivery of a secure platform handling **1,000+ real-time transactions daily**
+- 💰 **15% lower server costs** after a cloud architecture redesign
+- 🤝 Mentored **5 junior developers**, raising team productivity by **20%**
 
 ## 🛠️ Featured projects
 
@@ -62,21 +80,29 @@ Adding Google Gemini to real-world apps for in-app guidance and assistants.
 ## 🧰 Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,flutter,dart,java,spring,go,mysql,sqlite,tailwind,vite,webpack,jest,grafana,docker,githubactions&perline=10" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,nestjs,nextjs,react,graphql,python,go,java,flutter,aws,azure,postgres,mysql,redis,elasticsearch,docker,jenkins,githubactions,grafana,prometheus&perline=12" alt="Tech stack" />
 </p>
+
+**Observability:** ![Grafana](https://img.shields.io/badge/Grafana_Enterprise-F46800?logo=grafana&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus%20%2F%20Mimir-E6522C?logo=prometheus&logoColor=white) ![Loki](https://img.shields.io/badge/Loki-F2CC0C?logo=grafana&logoColor=black) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?logo=opentelemetry&logoColor=white) ![PromQL](https://img.shields.io/badge/PromQL%20%2F%20LogQL-555555)
+
+**Applied AI:** ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?logo=langchain&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white) ![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-0078D4?logo=microsoftazure&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-000000) ![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?logo=googlegemini&logoColor=white) ![Portkey](https://img.shields.io/badge/Portkey-6C47FF)
 
 ## 🌱 Currently exploring
 
-Grafana Scenes ML · LLM-powered app assistants (Gemini) · offline-first Flutter apps
+Agentic AI for AIOps · MCP tool ecosystems · tools that improve developer experience
 
 ## 💬 Ask me about
 
-Grafana plugin development · Node.js/Express APIs in TypeScript · React + Vite · Flutter · CI with GitHub Actions
+Grafana plugin development & Scenes · PromQL/LogQL · Node.js/NestJS microservices · AWS serverless · LangGraph agents & RAG
+
+## 🎓 Education
+
+**BCA**, Alagappa University · **Diploma in Information Technology**, NTTF
 
 <details>
 <summary>⚡ Fun fact</summary>
 
-I've built for both a dashboard and a mountain trail. A Grafana service graph and an app for a hill pilgrimage turn out to share one hard problem: showing the right information when things are busy.
+My first production stack was PHP (Yii), AngularJS and S3 video transcoding. Fourteen years later I'm building AI agents that read Prometheus metrics. The tools keep changing, but the job is still the same: turn noisy data into the right decision, fast.
 
 </details>
 

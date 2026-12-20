@@ -30,13 +30,21 @@ Only the structure is reused. All content comes from this account's own reposito
 | padayatra-backend | **private** | Node.js, Express, JWT, MySQL / SQLite, Swagger |
 | digital-yatra | **private** | Flutter + Node (README only) |
 
+### 3a. Resume (provided 2026-12-20)
+Senior Software Engineer B2 at Cognizant, Chennai. 14+ years of experience. Areas: Node.js/TypeScript/React, AWS serverless and microservices,
+observability (Grafana Enterprise, Scenes, Prometheus/Mimir, Loki, OpenTelemetry), applied AI (LangGraph, LangChain,
+Azure OpenAI, MCP, Portkey). Earlier role: Team Lead at InfoWave Knowledgeware (2011–2019). Education: BCA (Alagappa University) and a Diploma in IT (NTTF).
+
 ## 4. Content decisions
-- **Headline**: "Full-Stack Engineer · Observability & Grafana Plugins · Node.js · Flutter". Based on the repo evidence; the user can edit it.
+- **Headline**: taken from the resume title and summary. "Senior Software Engineer · Full-Stack · Observability & AIOps · Applied AI".
+- **Experience**: employers are named, but client names (Albertsons, Toyota, Victory Capital) are replaced with their domains, because client names are often confidential on public pages.
+- **Achievements**: the resume metrics are kept, but written without client names.
+- **Excluded personal data**: the phone number is left off the public page. Email and location are shown.
 - **Featured projects**: public repos only, so every link opens for visitors. Forks are excluded.
 - **Private work**: mentioned in a general way in "What I do" (mobile + AI app). Not named or linked.
-- **Tech stack**: only technologies that appear in code or manifests.
-- **Contact badges**: GitHub only for now. LinkedIn, website and email are not on the profile, so they are left as commented-out placeholders and none are made up.
-- **No invented claims**: no years of experience, employer or metrics that the repos don't show.
+- **Tech stack**: what appears in the repos, plus the resume skills. Skills without a skill icon get a shields.io badge.
+- **Contact badges**: GitHub and Email (from the resume). The resume PDF has no LinkedIn URL, so LinkedIn stays a commented-out placeholder.
+- **No invented claims**: every claim comes from the repos or the resume.
 
 ## 5. Deliverables
 - `README.md` — the profile page
@@ -49,6 +57,6 @@ Only the structure is reused. All content comes from this account's own reposito
 - Every skill icon and badge renders
 
 ## 7. Follow-ups for the owner
-- Fill in the LinkedIn, website and email placeholders in `README.md`
+- Fill in the LinkedIn placeholder in `README.md`
 - Set bio and location under GitHub → Settings → Profile
 - Add descriptions and topics to the public repos (most are blank; Fiservproject says "testinig")
