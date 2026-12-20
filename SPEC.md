@@ -31,7 +31,7 @@ Only the structure is reused. All content comes from this account's own reposito
 | digital-yatra | **private** | Flutter + Node (README only) |
 
 ### 3a. Resume (provided 2026-12-20)
-Senior Software Engineer B2 at Cognizant, Chennai. 14+ years of experience. Areas: Node.js/TypeScript/React, AWS serverless and microservices,
+Senior Software Engineer B2 at Cognizant. Location: Bangalore, Karnataka, India (updated by the owner 2026-12-20; the resume says Chennai). 14+ years of experience. Areas: Node.js/TypeScript/React, AWS serverless and microservices,
 observability (Grafana Enterprise, Scenes, Prometheus/Mimir, Loki, OpenTelemetry), applied AI (LangGraph, LangChain,
 Azure OpenAI, MCP, Portkey). Earlier role: Team Lead at InfoWave Knowledgeware (2011–2019). Education: BCA (Alagappa University) and a Diploma in IT (NTTF).
 
@@ -58,4 +58,3 @@ Azure OpenAI, MCP, Portkey). Earlier role: Team Lead at InfoWave Knowledgeware (
 
 ## 7. Follow-ups for the owner
 - Set bio and location under GitHub → Settings → Profile
-- Add topics to the public repos (descriptions were written on 2026-12-20)
