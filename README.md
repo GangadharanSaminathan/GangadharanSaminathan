@@ -2,7 +2,7 @@
 
 ## Hi, I'm Gangadharan Saminathan 👋
 
-### Senior Software Engineer · Full-Stack (Node.js · TypeScript · React) · Observability & AIOps · Applied AI
+### Senior Site Reliability Engineer · Observability & AIOps · Full-Stack (Node.js · TypeScript · React) · Applied AI
 
 14+ years building web platforms, from serverless AWS microservices to enterprise Grafana plugins and agentic AI assistants.
 
@@ -53,7 +53,7 @@ End-to-end ownership from design to deployment, reusable React/TypeScript compon
 
 | Period | Role | Client & domain |
 |---|---|---|
-| 2025 – now | Senior Software Engineer · **Cognizant** | **Albertsons**: enterprise observability & AIOps platform |
+| 2025 – now | Senior Site Reliability Engineer · **Cognizant** | **Albertsons**: enterprise observability & AIOps platform |
 | 2024 | Senior Software Engineer · **Cognizant** | **Toyota**: mobile dispatch app for vehicle logistics |
 | 2020 – 2024 | Senior Software Engineer · **Cognizant** | **Victory Capital**: B2C platform for a global asset manager |
 | 2019 – 2020 | Senior Software Engineer · **Cognizant** | **Smarthinking**: online tutoring & learning platform |
