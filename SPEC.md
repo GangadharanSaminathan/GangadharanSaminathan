@@ -43,7 +43,7 @@ Azure OpenAI, MCP, Portkey). Earlier role: Team Lead at InfoWave Knowledgeware (
 - **Featured projects**: public repos only, so every link opens for visitors. Forks are excluded.
 - **Private work**: mentioned in a general way in "What I do" (mobile + AI app). Not named or linked.
 - **Tech stack**: what appears in the repos, plus the resume skills. Skills without a skill icon get a shields.io badge.
-- **Contact badges**: GitHub and Email (from the resume). The resume PDF has no LinkedIn URL, so LinkedIn stays a commented-out placeholder.
+- **Contact badges**: GitHub and Email (from the resume). LinkedIn (https://www.linkedin.com/in/gangadharan-saminathan/).
 - **No invented claims**: every claim comes from the repos or the resume.
 
 ## 5. Deliverables
@@ -57,6 +57,5 @@ Azure OpenAI, MCP, Portkey). Earlier role: Team Lead at InfoWave Knowledgeware (
 - Every skill icon and badge renders
 
 ## 7. Follow-ups for the owner
-- Fill in the LinkedIn placeholder in `README.md`
 - Set bio and location under GitHub → Settings → Profile
 - Add descriptions and topics to the public repos (most are blank; Fiservproject says "testinig")
