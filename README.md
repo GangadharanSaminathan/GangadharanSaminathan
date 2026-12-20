@@ -23,7 +23,7 @@
 <td width="50%" valign="top">
 
 **Observability & AIOps**
-Enterprise observability platforms: custom Grafana Enterprise plugins (Scenes, Plugin SDK), alert intelligence, SLO tracking, RCA and forecasting. Built on Prometheus/Mimir, Loki and OpenTelemetry.
+Enterprise observability platform for Albertsons: custom Grafana Enterprise plugins (Scenes, Plugin SDK), alert intelligence, SLO tracking, RCA and forecasting. Built on Prometheus/Mimir, Loki and OpenTelemetry.
 
 </td>
 <td width="50%" valign="top">
@@ -51,19 +51,19 @@ End-to-end ownership from design to deployment, reusable React/TypeScript compon
 
 ## 💼 Experience at a glance
 
-| Period | Role | Domain |
+| Period | Role | Client & domain |
 |---|---|---|
-| 2025 – now | Senior Software Engineer · **Cognizant** | Enterprise observability & AIOps platform for retail |
-| 2024 | Senior Software Engineer · **Cognizant** | Mobile-first vehicle logistics & dispatch app |
-| 2020 – 2024 | Senior Software Engineer · **Cognizant** | B2C platform for a global asset-management firm |
-| 2019 – 2020 | Senior Software Engineer · **Cognizant** | Online tutoring & learning platform |
-| 2011 – 2019 | Team Lead · **InfoWave Knowledgeware** | Multi-tenant cloud media asset management (S3, transcoding, streaming) |
+| 2025 – now | Senior Software Engineer · **Cognizant** | **Albertsons**: enterprise observability & AIOps platform |
+| 2024 | Senior Software Engineer · **Cognizant** | **Toyota**: mobile dispatch app for vehicle logistics |
+| 2020 – 2024 | Senior Software Engineer · **Cognizant** | **Victory Capital**: B2C platform for a global asset manager |
+| 2019 – 2020 | Senior Software Engineer · **Cognizant** | **Smarthinking**: online tutoring & learning platform |
+| 2011 – 2019 | Team Lead · **InfoWave Knowledgeware** | **Show On The Cloud**: multi-tenant cloud media asset management (S3, transcoding, streaming) |
 
 ## 🏆 Highlights
 
-- 📈 **+30% app usage** from UI/UX improvements to a logistics dispatch app
-- ⚡ Led delivery of a secure platform handling **1,000+ real-time transactions daily**
-- 💰 **15% lower server costs** after a cloud architecture redesign
+- 📈 **+30% app usage** from UI/UX improvements to the Toyota Mobile Dispatch App
+- ⚡ Led delivery of a secure platform handling **1,000+ real-time transactions daily** for Victory Capital
+- 💰 **15% lower server costs** after a cloud architecture redesign at InfoWave Knowledgeware
 - 🤝 Mentored **5 junior developers**, raising team productivity by **20%**
 
 ## 🛠️ Featured projects

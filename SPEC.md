@@ -37,8 +37,8 @@ Azure OpenAI, MCP, Portkey). Earlier role: Team Lead at InfoWave Knowledgeware (
 
 ## 4. Content decisions
 - **Headline**: taken from the resume title and summary. "Senior Software Engineer · Full-Stack · Observability & AIOps · Applied AI".
-- **Experience**: employers are named, but client names (Albertsons, Toyota, Victory Capital) are replaced with their domains, because client names are often confidential on public pages.
-- **Achievements**: the resume metrics are kept, but written without client names.
+- **Experience**: employers and client names (Albertsons, Toyota, Victory Capital, Smarthinking, Show On The Cloud) are shown, as the owner asked on 2026-12-20.
+- **Achievements**: the resume metrics are kept, with their client names.
 - **Excluded personal data**: the phone number is left off the public page. Email and location are shown.
 - **Featured projects**: public repos only, so every link opens for visitors. Forks are excluded.
 - **Private work**: mentioned in a general way in "What I do" (mobile + AI app). Not named or linked.
