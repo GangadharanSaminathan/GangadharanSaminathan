@@ -4,7 +4,7 @@
 
 ### Senior Site Reliability Engineer · Observability & AIOps · Full-Stack (Node.js · TypeScript · React) · Applied AI
 
-14+ years building web platforms, from serverless AWS microservices to enterprise Grafana plugins and agentic AI assistants.
+14+ years in software engineering, now focused on keeping production reliable with SLO tracking, alert intelligence, root-cause analysis and agentic AI for faster incident response, all built on Grafana, Prometheus, Loki and OpenTelemetry.
 
 📍 Bangalore, Karnataka, India
 
