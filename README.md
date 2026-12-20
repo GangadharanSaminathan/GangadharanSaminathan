@@ -87,11 +87,11 @@ Highly available, serverless and microservice platforms on AWS (Node.js, NestJS,
 
 ## 🌱 Currently exploring
 
-Agentic AI for AIOps · MCP tool ecosystems · tools that improve developer experience
+Agentic AI for incident triage & root-cause analysis · MCP tools for operations · alert forecasting & anomaly detection · tools that improve developer experience
 
 ## 💬 Ask me about
 
-Grafana plugin development & Scenes · PromQL/LogQL · Node.js/NestJS microservices · AWS serverless · LangGraph agents & RAG
+SLOs & observability design · alert noise reduction & classification · PromQL/LogQL · OpenTelemetry instrumentation · Grafana plugin development & Scenes · AWS serverless reliability · LangGraph agents for AIOps
 
 ## 🎓 Education
 
