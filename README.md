@@ -22,28 +22,28 @@
 <tr>
 <td width="50%" valign="top">
 
-**Observability & AIOps**
-Enterprise observability platform for Albertsons: custom Grafana Enterprise plugins (Scenes, Plugin SDK), alert intelligence, SLO tracking, RCA and forecasting. Built on Prometheus/Mimir, Loki and OpenTelemetry.
+**Observability & SLOs**
+Enterprise observability for Albertsons: Grafana Enterprise dashboards and custom plugins, SLO tracking, OpenTelemetry instrumentation, and PromQL/LogQL telemetry correlation across Prometheus/Mimir and Loki.
 
 </td>
 <td width="50%" valign="top">
 
-**Applied & agentic AI**
-AI chatbots for operations teams built with LangGraph, LangChain, Azure OpenAI, MCP tools, embeddings and hybrid retrieval, routed through a Portkey gateway.
+**Alerting & incident response**
+An alert collector that ingests, classifies and ranks alerts across distributed services. It covers anomaly alerts (rate, errors, duration, saturation), an RCA hub, forecasting, and a service-dependency graph for faster root cause.
 
 </td>
 </tr>
 <tr>
 <td valign="top">
 
-**Cloud-native backends**
-Node.js, NestJS and Express microservices and serverless (Lambda) workloads on AWS, with GraphQL/REST APIs, OAuth 2.0 and CI/CD through Jenkins and GitHub.
+**AIOps & agentic AI**
+An operations AI assistant built with LangGraph, LangChain, Azure OpenAI and MCP tools, using embeddings and hybrid retrieval behind a Portkey gateway, that helps engineers detect, diagnose and respond.
 
 </td>
 <td valign="top">
 
-**Full-stack delivery & leadership**
-End-to-end ownership from design to deployment, reusable React/TypeScript component libraries, and mentoring teams on cloud-native practices and code quality.
+**Reliable cloud platforms**
+Highly available, serverless and microservice platforms on AWS (Node.js, NestJS, Lambda), plus CI/CD with Jenkins and GitHub, OAuth 2.0, cost-efficient architecture, and mentoring teams on cloud-native practices.
 
 </td>
 </tr>
