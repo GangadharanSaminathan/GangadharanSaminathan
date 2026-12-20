@@ -58,4 +58,4 @@ Azure OpenAI, MCP, Portkey). Earlier role: Team Lead at InfoWave Knowledgeware (
 
 ## 7. Follow-ups for the owner
 - Set bio and location under GitHub → Settings → Profile
-- Add descriptions and topics to the public repos (most are blank; Fiservproject says "testinig")
+- Add topics to the public repos (descriptions were written on 2026-12-20)
